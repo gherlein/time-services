@@ -307,3 +307,8 @@ I really want to explore debugging gRPC applications.  Here's some things I plan
 
 I'll do more examples of each as I work my way through.
 
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Learning gRPC in golang - with some ChatGPT help](https://blog.herlein.com/post/golang-grpc-chatgpt/)
